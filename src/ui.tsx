@@ -78,6 +78,7 @@ const TONES: Record<string, string> = {
   high: "bad",
   critical: "bad",
   failed: "bad",
+  expired: "bad",
   missing: "bad",
   stale: "bad",
   low: "muted",
